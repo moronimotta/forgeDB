@@ -1,9 +1,10 @@
 package http
 
 import (
-	"forgedb/crud"
-	"forgedb/db"
 	"reflect"
+
+	"github.com/moronimotta/forgeDB/crud"
+	"github.com/moronimotta/forgeDB/db"
 
 	"github.com/gin-gonic/gin"
 )

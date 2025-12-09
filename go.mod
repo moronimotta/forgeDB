@@ -1,4 +1,4 @@
-module forgedb
+module github.com/moronimotta/forgeDB
 
 go 1.25.4
 

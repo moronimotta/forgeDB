@@ -1,6 +1,6 @@
 package crud
 
-import "forgedb/db"
+import "github.com/moronimotta/forgeDB/db"
 
 type Repo struct {
 	CRUDBase

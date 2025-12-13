@@ -15,7 +15,7 @@ Purpose:
 - Practice advanced Go concepts: reflection, interfaces, and generic repository patterns
 - Build reusable tools that improve developer productivity
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/IjetIXdy3os)
 
 # Development Environment
 
